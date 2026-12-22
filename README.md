@@ -77,16 +77,6 @@ java ReadBankAccountsRandomly       # look up one account by number
 
 Try bad input on purpose, like letters, a negative balance, or the same account twice, to see the validation.
 
-### Running it by hand (already in the folder)
-
-```bash
-javac -d out *.java
-cd out
-java CreateBankFile                 # add accounts; 9999 to stop
-java ReadBankAccountsSequentially   # list every account with a total
-java ReadBankAccountsRandomly       # look up one account by number
-```
-
 ## Sample output
 
 ```
