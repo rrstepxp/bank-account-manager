@@ -42,39 +42,50 @@ Because every record is the same size, account *n* always starts at byte `n × 2
 
 ## Run it
 
-You need Java 8 or newer. Check with `java -version`. If it's missing, install the free JDK from [adoptium.net](https://adoptium.net).
+### Step 1: Install Java (one time)
 
-**1. Get the code** (pick one):
+Open a terminal and type `java -version`. If you see a version number, skip to Step 2.
 
-```bash
-git clone https://github.com/rrstepxp/bank-account-manager.git
-cd bank-account-manager
-```
+If not, download the free JDK from [adoptium.net](https://adoptium.net) and run the installer:
+- **Mac:** open the downloaded `.pkg` file in Downloads and click through. Pick **aarch64** for Apple Silicon (M1 to M4) or **x64** for Intel.
+- **Windows:** run the `.msi` and check **Add to PATH** during setup.
 
-Or click **Code > Download ZIP** on this page, unzip it, and open a terminal in the unzipped `bank-account-manager-main` folder:
+### Step 2: Download this project
+
+Click the green **Code** button on this page, then **Download ZIP**, and unzip it. You'll get a folder called `bank-account-manager-main`.
+
+### Step 3: Start it
+
+**Mac:** open Terminal and paste:
 
 ```bash
 cd ~/Downloads/bank-account-manager-main
+sh run.sh
 ```
 
-**2. Compile:**
+**Windows:** open the unzipped folder and double-click **`run.bat`**.
+
+A menu appears:
+
+```
+Bank Account Manager
+1) Add, update, or delete accounts
+2) List all accounts
+3) Look up one account
+4) Quit
+```
+
+Pick **1** and try account `42`, name `Smith`, balance `1250`, then type `9999` to go back to the menu. Pick **2** to see it listed. Try bad input on purpose, like letters, a negative balance, or the same account twice, to see the validation.
+
+### Running it by hand (for developers)
 
 ```bash
 javac -d out *.java
 cd out
-```
-
-**3. Run:**
-
-```bash
-java CreateBankFile                 # add accounts; type 9999 to stop
+java CreateBankFile                 # add accounts; 9999 to stop
 java ReadBankAccountsSequentially   # list every account with a total
 java ReadBankAccountsRandomly       # look up one account by number
 ```
-
-Try account `42`, name `Smith`, balance `1250`. Then try bad input on purpose (letters, a negative balance, or the same account twice) to see the validation.
-
-Each program also accepts a file path, for example `java CreateBankFile test.dat`.
 
 ## Sample output
 
