@@ -45,7 +45,7 @@ Because every record is the same size, account *n* always starts at byte `n × 2
 Requires Java 8 or newer.
 
 ```bash
-javac -d out src/*.java
+javac -d out *.java
 cd out
 java CreateBankFile
 java ReadBankAccountsSequentially
