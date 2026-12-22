@@ -42,15 +42,37 @@ Because every record is the same size, account *n* always starts at byte `n × 2
 
 ## Run it
 
-Requires Java 8 or newer.
+You need Java 8 or newer. Check with `java -version`. If it's missing, install the free JDK from [adoptium.net](https://adoptium.net).
+
+**1. Get the code** (pick one):
+
+```bash
+git clone https://github.com/rrstepxp/bank-account-manager.git
+cd bank-account-manager
+```
+
+Or click **Code > Download ZIP** on this page, unzip it, and open a terminal in the unzipped `bank-account-manager-main` folder:
+
+```bash
+cd ~/Downloads/bank-account-manager-main
+```
+
+**2. Compile:**
 
 ```bash
 javac -d out *.java
 cd out
-java CreateBankFile
-java ReadBankAccountsSequentially
-java ReadBankAccountsRandomly
 ```
+
+**3. Run:**
+
+```bash
+java CreateBankFile                 # add accounts; type 9999 to stop
+java ReadBankAccountsSequentially   # list every account with a total
+java ReadBankAccountsRandomly       # look up one account by number
+```
+
+Try account `42`, name `Smith`, balance `1250`. Then try bad input on purpose (letters, a negative balance, or the same account twice) to see the validation.
 
 Each program also accepts a file path, for example `java CreateBankFile test.dat`.
 
