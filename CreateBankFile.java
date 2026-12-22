@@ -35,6 +35,12 @@ public class CreateBankFile {
                 if (!current.isBlank()) {
                     System.out.println("Account already exists: " + current);
                     String choice = input.readLine("Update (u), delete (d), or skip (s)? ");
+                    // Re-ask until the answer is one of the three choices
+                    while (choice != null && !choice.equalsIgnoreCase("u")
+                            && !choice.equalsIgnoreCase("d") && !choice.equalsIgnoreCase("s")) {
+                        System.out.println("Please type u, d, or s.");
+                        choice = input.readLine("Update (u), delete (d), or skip (s)? ");
+                    }
                     if (choice == null) break;
                     if (choice.equalsIgnoreCase("d")) {
                         if (input.confirm("Delete account " + String.format("%04d", acct) + "?")) {
