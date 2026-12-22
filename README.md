@@ -77,8 +77,6 @@ java ReadBankAccountsRandomly       # look up one account by number
 
 Try bad input on purpose, like letters, a negative balance, or the same account twice, to see the validation.
 
-**Shortcut:** after downloading, you can also start a menu with `sh run.sh` (Mac) or by double-clicking `run.bat` (Windows).
-
 ### Running it by hand (already in the folder)
 
 ```bash
