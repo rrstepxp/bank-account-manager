@@ -42,39 +42,44 @@ Because every record is the same size, account *n* always starts at byte `n × 2
 
 ## Run it
 
-Requires Java 8 or newer.
+Requires Java 8 or newer. Copy and paste these lines into your terminal, one at a time. They download the project, compile it, and start it.
 
-### Step 1: Download this project
+**Mac or Linux (Terminal):**
 
-Click the green **Code** button on this page, then **Download ZIP**, and unzip it. You'll get a folder called `bank-account-manager-main`.
-
-### Step 2: Start it
-
-**Mac (Terminal):**
-1. Open Terminal.
-2. Type `sh` followed by a space. Don't press Enter yet.
-3. Drag the **`run.sh`** file from the unzipped folder into the Terminal window.
-4. Press Enter.
-
-Dragging the file fills in the right path, so it works no matter where the folder is or what it's named.
+```bash
+cd ~/Downloads
+curl -L -o bank.zip https://github.com/rrstepxp/bank-account-manager/archive/refs/heads/main.zip
+unzip bank.zip
+cd bank-account-manager-main
+javac -d out *.java
+cd out
+java CreateBankFile
+```
 
 **Windows (Command Prompt):**
-- Double-click **`run.bat`** in the unzipped folder, **or**
-- Open Command Prompt, type `cd ` followed by a space, drag the unzipped folder into the window, press Enter, then type `run.bat` and press Enter.
 
-A menu appears:
-
-```
-Bank Account Manager
-1) Add, update, or delete accounts
-2) List all accounts
-3) Look up one account
-4) Quit
+```bat
+cd %USERPROFILE%\Downloads
+curl -L -o bank.zip https://github.com/rrstepxp/bank-account-manager/archive/refs/heads/main.zip
+tar -xf bank.zip
+cd bank-account-manager-main
+javac -d out *.java
+cd out
+java CreateBankFile
 ```
 
-Pick **1** and try account `42`, name `Smith`, balance `1250`, then type `9999` to go back to the menu. Pick **2** to see it listed. Try bad input on purpose, like letters, a negative balance, or the same account twice, to see the validation.
+Try account `42`, name `Smith`, balance `1250`, then type `9999` to stop. Then, from the same `out` folder:
 
-### Running it by hand (for developers)
+```bash
+java ReadBankAccountsSequentially   # list every account with a total
+java ReadBankAccountsRandomly       # look up one account by number
+```
+
+Try bad input on purpose, like letters, a negative balance, or the same account twice, to see the validation.
+
+**Shortcut:** after downloading, you can also start a menu with `sh run.sh` (Mac) or by double-clicking `run.bat` (Windows).
+
+### Running it by hand (already in the folder)
 
 ```bash
 javac -d out *.java
