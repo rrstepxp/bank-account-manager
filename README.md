@@ -1,5 +1,7 @@
 # Bank Account Manager (Java, Random-Access Files)
 
+[![Build and test](https://github.com/rrstepxp/bank-account-manager/actions/workflows/test.yml/badge.svg)](https://github.com/rrstepxp/bank-account-manager/actions/workflows/test.yml)
+
 A command-line Java program that stores bank accounts in a fixed-size binary file and looks them up two ways: by reading every record in order, or by jumping straight to one record using its account number.
 
 I first built this for ITC 2100 at Northeastern University. I rebuilt it to fix the gaps from the original: shared code, input validation, safer file handling, and update/delete support.
@@ -42,7 +44,13 @@ Because every record is the same size, account *n* always starts at byte `n × 2
 
 ## Run it
 
-Requires Java 8 or newer. Copy and paste these lines into your terminal, one at a time. They download the project, compile it, and start it.
+**No install (runs in your browser):** [Open in GitHub Codespaces](https://codespaces.new/rrstepxp/bank-account-manager). When the terminal opens, paste:
+
+```bash
+javac -d out *.java && cd out && java CreateBankFile
+```
+
+**On your own computer:** requires Java 8 or newer. Copy and paste these lines into your terminal, one at a time. They download the project, compile it, and start it.
 
 **Mac or Linux (Terminal):**
 
