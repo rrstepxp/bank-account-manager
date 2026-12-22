@@ -42,19 +42,13 @@ Because every record is the same size, account *n* always starts at byte `n × 2
 
 ## Run it
 
-### Step 1: Install Java (one time)
+Requires Java 8 or newer.
 
-Open a terminal and type `java -version`. If you see a version number, skip to Step 2.
-
-If not, download the free JDK from [adoptium.net](https://adoptium.net) and run the installer:
-- **Mac:** open the downloaded `.pkg` file in Downloads and click through. Pick **aarch64** for Apple Silicon (M1 to M4) or **x64** for Intel.
-- **Windows:** run the `.msi` and check **Add to PATH** during setup.
-
-### Step 2: Download this project
+### Step 1: Download this project
 
 Click the green **Code** button on this page, then **Download ZIP**, and unzip it. You'll get a folder called `bank-account-manager-main`.
 
-### Step 3: Start it
+### Step 2: Start it
 
 **Mac:** open Terminal and paste:
 
