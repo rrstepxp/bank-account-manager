@@ -50,14 +50,17 @@ Click the green **Code** button on this page, then **Download ZIP**, and unzip i
 
 ### Step 2: Start it
 
-**Mac:** open Terminal and paste:
+**Mac (Terminal):**
+1. Open Terminal.
+2. Type `sh` followed by a space. Don't press Enter yet.
+3. Drag the **`run.sh`** file from the unzipped folder into the Terminal window.
+4. Press Enter.
 
-```bash
-cd ~/Downloads/bank-account-manager-main
-sh run.sh
-```
+Dragging the file fills in the right path, so it works no matter where the folder is or what it's named.
 
-**Windows:** open the unzipped folder and double-click **`run.bat`**.
+**Windows (Command Prompt):**
+- Double-click **`run.bat`** in the unzipped folder, **or**
+- Open Command Prompt, type `cd ` followed by a space, drag the unzipped folder into the window, press Enter, then type `run.bat` and press Enter.
 
 A menu appears:
 
