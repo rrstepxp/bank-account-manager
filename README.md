@@ -57,7 +57,7 @@ javac -d out *.java && cd out && java CreateBankFile
 ```bash
 cd ~/Downloads
 curl -L -o bank.zip https://github.com/rrstepxp/bank-account-manager/archive/refs/heads/main.zip
-unzip bank.zip
+unzip -o bank.zip
 cd bank-account-manager-main
 javac -d out *.java
 cd out
